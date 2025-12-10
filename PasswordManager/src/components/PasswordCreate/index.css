@@ -1,0 +1,199 @@
+.bg-container {
+  background-image: linear-gradient(
+    0deg,
+    rgba(195, 202, 234, 1) 0%,
+    rgba(155, 169, 235, 1) 85%
+  );
+  min-height: 100vh;
+  padding: 1.5% 8%;
+}
+
+.app-logo {
+  height: 50px;
+  width: 170px;
+}
+
+.top-section {
+  margin-top: 12px;
+  border-radius: 12px;
+  display: flex;
+  justify-content: space-between;
+  background-color: #454f84;
+  padding: 40px 30px;
+}
+
+.top-section-header {
+  color: white;
+  font-size: 22px;
+  font-weight: 700;
+}
+.form-card {
+  display: flex;
+  border-radius: 12px;
+  flex-direction: column;
+  align-items: flex-start;
+  background-color: #5763a5;
+  padding: 15px;
+  width: 45%;
+  height: 320px;
+}
+
+.add-btn {
+  align-self: flex-end;
+}
+
+.img-container {
+  width: 45%;
+}
+
+.pm-img {
+  height: 350px;
+  width: 50%;
+}
+
+.input-field-one,
+.input-field-two,
+.input-field-three {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  margin-bottom: 20px;
+  width: 100%;
+  border-radius: 2px;
+}
+
+.input-img-container {
+  background-color: transparent;
+  border-right: solid 1px #c7c5c5;
+  padding: 11px;
+}
+
+.input-img {
+  height: 20px;
+  width: 20px;
+}
+
+.input-feild {
+  background-color: transparent;
+  border: none;
+  width: 100%;
+  padding: 0 8px;
+  outline: none;
+}
+
+.add-btn {
+  background-color: #0b69ff;
+  border-radius: 3px;
+  height: 40px;
+  width: 100px;
+  border: none;
+  color: white;
+  outline: none;
+}
+
+/* ########################################### */
+
+.input-field-four {
+  background-color: white;
+  display: flex;
+  align-items: center;
+  width: 200px;
+  border-radius: 2px;
+  height: 25px;
+}
+
+.input-img-container-one {
+  background-color: transparent;
+  height: 100%;
+  border-right: solid 1px #c7c5c5;
+  padding: 3px 15px;
+}
+
+.bottom-section {
+  margin-top: 12px;
+  border-radius: 12px;
+  background-color: #454f84;
+  padding: 12px 30px;
+  justify-content: space-between;
+  min-height: 450px;
+}
+
+.header-section {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.no-of-items {
+  color: white;
+  font-weight: 700;
+  font-size: 18px;
+  margin: 0;
+}
+
+.no-of-pass-card {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.no-of-pass-card p {
+  border: solid 1px #c3caea;
+  border-radius: 5px;
+  padding: 2px 7px;
+  font-size: 14px;
+  color: #c3caea;
+}
+
+hr {
+  border: none;
+  outline: none;
+  height: 2px;
+  background-color: #d8e0ffa0;
+  border-radius: 4px;
+  margin-top: 13px;
+}
+
+.toggle-pass-label {
+  color: white;
+  font-weight: 500;
+}
+
+.toggle-pass {
+  height: 20px;
+  width: 30px;
+}
+
+.show-pass-container {
+  display: flex;
+  align-items: center;
+  justify-content: flex-end;
+}
+
+.passwords-container {
+  list-style-type: none;
+  padding-left: 0;
+  flex-wrap: wrap;
+  display: flex;
+  gap: 20px;
+}
+
+.no-pass {
+  height: 280px;
+  width: 450px;
+}
+.no-items-display {
+  margin-left: 25%;
+}
+.no-pass-text {
+  font-size: 20px;
+  color: white;
+  font-weight: 500;
+  text-align: center;
+}
+
+button {
+  outline: none;
+  border: none;
+  background-color: transparent;
+}

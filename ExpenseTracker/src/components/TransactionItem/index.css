@@ -1,0 +1,31 @@
+transaction-item-container {
+  display: flex;
+  gap: 15%;
+  border: solid 1px #bcc4cd;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  border-top: none;
+}
+
+.transaction-item-container {
+  display: flex;
+  gap: 15%;
+  border: solid 1px #bcc4cd;
+  padding-left: 20px;
+  padding-right: 20px;
+  padding-top: 10px;
+  padding-bottom: 10px;
+  align-items: center;
+}
+
+.transaction-item-container p {
+  margin: 0;
+}
+
+.del {
+  height: 20px;
+  width: 20px;
+  cursor: pointer;
+}
